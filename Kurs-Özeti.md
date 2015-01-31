@@ -3,7 +3,7 @@
 + [Özgür Yazılım hakkında bilgilendirme](https://github.com/akademikbilisim/ab2015-android-a/wiki/%C3%96zg%C3%BCr-Yaz%C4%B1l%C4%B1m-hakk%C4%B1nda-bilgilendirme)
 + [Android nedir, nasıl çalışır?](https://github.com/akademikbilisim/ab2015-android-a/wiki/Android-nedir,-nas%C4%B1l-%C3%A7al%C4%B1%C5%9F%C4%B1r%3F)
 + [Android üzerine geliştirme yapmak için gerekli materyallerin tanıtımı](https://github.com/akademikbilisim/ab2015-android-a/wiki/Android-%C3%BCzerine-geli%C5%9Ftirme-yapmak-i%C3%A7in-gerekli-materyallerin-tan%C4%B1t%C4%B1m%C4%B1)
-+ Android Studio arayüzünün tanıtımı ve gerekli özelliklerinin kullanımı  
++ [Android Studio arayüzünün tanıtımı ve gerekli özelliklerinin kullanımı](https://github.com/akademikbilisim/ab2015-android-a/wiki/Android-Studio-aray%C3%BCz%C3%BCn%C3%BCn-tan%C4%B1t%C4%B1m%C4%B1-ve-gerekli-%C3%B6zelliklerinin-kullan%C4%B1m%C4%B1)
 
 ### Basit Uygulama Mekanikleri  
 + Bir Android uygulamasının ağaç yapısı
