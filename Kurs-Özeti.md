@@ -1,5 +1,6 @@
 1.Gün özeti aşağıdaki şekildedir;
 ### Geliştirme Öncesi
++ Özgür Yazılım hakkında bilgilendirme
 + Android nedir, nasıl çalışır?
 + Android üzerine geliştirme yapmak için gerekli materyallerin tanıtımı
 + Android Studio arayüzünün tanıtımı ve gerekli özelliklerinin kullanımı  
