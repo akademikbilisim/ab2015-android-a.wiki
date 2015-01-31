@@ -8,7 +8,7 @@
 ### Basit Uygulama Mekanikleri  
 + Bir Android uygulamasının ağaç yapısı
 + Android manifest dosyası
-+ Activity sınıfının çalışma mantığı ve uygulanması
++ [Activity sınıfının çalışma mantığı ve uygulanması](https://github.com/akademikbilisim/ab2015-android-a/wiki/Activity-S%C4%B1n%C4%B1f%C4%B1)
 + Log sınıfının türleri ve uygulanması
 + View ve Layout sınıflarının tanıtımı ve uygulanması
 + Button, EditText ve Listener sınıflarının tanıtımı ve uygulanması
