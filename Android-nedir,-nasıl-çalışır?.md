@@ -5,6 +5,9 @@ Zaman içerisinde Java'nın ve platformun esnekliği sayesinde, yalnızca telefo
   
 Android Açık Kaynak Projesi (AOSP) üzerinden açık kaynak bir proje olarak sürdürülmektedir ve Apache Yazılım Lisansı 2.0 ile lisanslanmıştır.  
   
+### Nasıl Çalışır?  
+Android İşletim Sistemi, desteklenen cihaz donanımı üzerine kurulmuş Linux kerneli ile yazılımcılara sunulan Android SDK arasındaki tüm kütüphaneleri sağlar ve akışlarını kontrol eder. Android'de, Java kodunu çalıştıran JVM ile birlikte, Android platformunun işlemci ve hafıza kullanımına optimize olarak dizayn edilen Dalvik kullanılmaktadır. Ancak Dalvik Android 5.0 ile birlikte yerini komple olarak ART'a bırakmıştır.  
+  
 ### Referanslar
 + *[Apache Yazılım Lisansı 2.0](http://ozgurlisanslar.org.tr/apache/)*  
 + *[Android Lisans Sayfası](https://source.android.com/source/licenses.html)*  
