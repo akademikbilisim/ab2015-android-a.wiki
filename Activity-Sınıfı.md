@@ -10,5 +10,6 @@ Bir Activity, sistem tarafından belirlenmiş bir yaşam döngüsüne sahiptir; 
 + **onPause():** Activity ön taraftan, ara verme konumuna geçtiği zaman tetiklenir. Bu durum uygulamanın Home butonuna basılarak görünmez hale gelmesi ile ya da başka bir Activity'nin ön tarafta çalışma konumuna geçmesi ile gerçekleşir. Bu method içerisinde, verilerin kaydedilmesi ve ön yüzdeki bazı materyallerin (dialog, animation gibi) durdurulması gerçekleştirilir.  
 + **onStop():**  Activity'nin ön taraftan arka konuma geçmesi ile gerçekleşir ve onPause() methodundan sonra tetiklenir.  
 + **onDestroy():** Activity kapatıldığı (finish()) zaman tetiklenmektedir.  
+  
 ### Referanslar
 + [Android Developers: Activity](http://developer.android.com/reference/android/app/Activity.html)
