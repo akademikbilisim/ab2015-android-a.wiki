@@ -4,6 +4,6 @@ Android Linux kerneli üzerinde çalışan ve şu anda Google tarafından geliş
 Android Açık Kaynak Projesi (AOSP) üzerinden açık kaynak bir proje olarak sürdürülmektedir ve Apache Yazılım Lisansı 2.0 ile lisanslanmıştır.  
   
 ### Referanslar
-*[Apache Yazılım Lisansı 2.0](http://ozgurlisanslar.org.tr/apache/)*  
-*[Android Lisans Sayfası](https://source.android.com/source/licenses.html)*  
-*[Android Open Source Project](https://source.android.com/)*  
++ *[Apache Yazılım Lisansı 2.0](http://ozgurlisanslar.org.tr/apache/)*  
++ *[Android Lisans Sayfası](https://source.android.com/source/licenses.html)*  
++ *[Android Open Source Project](https://source.android.com/)*  
