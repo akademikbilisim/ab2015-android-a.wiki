@@ -2,7 +2,7 @@
 ### Geliştirme Öncesi
 + Android nedir, nasıl çalışır?
 + Android üzerine geliştirme yapmak için gerekli materyallerin tanıtımı
-+ Android Studio üzerindeki gerekli parçaların kullanımı  
++ Android Studio arayüzünün tanıtımı ve gerekli özelliklerinin kullanımı  
 
 ### Basit Uygulama Mekanikleri  
 + Bir Android uygulamasının ağaç yapısı
