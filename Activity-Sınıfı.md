@@ -7,4 +7,9 @@ Bir Activity, sistem tarafından belirlenmiş bir yaşam döngüsüne sahiptir; 
 + **onCreate(Bundle savedInstanceState):** Activity oluşturulduğu zaman çağırılır. Arayüz oluşturulma ve arayüze verilerin eklenmesi bu durumda yapılmalıdır. Ayrıca eğer Activity bir şekilde durdurulduysa, durdurulduğu zamanki halini parametre içinde gönderir ve geliştiricinin buna uygun olarak verileri tekrar yüklemesine gerek kalmadan, eski duruma ulaşmasında yardımcı olur.  
 + **onStart():** Oluşturulan Activity kullanıcı tarafından görünür hale geldiği zaman tetiklenir. Çalıştırıldıktan sonra eğer uygulama ön tarafta (foreground) çalışıyorsa onResume(), eğer çalışması durduysa onStop() methodu tetiklenir.  
 + **onResume():** Kullanıcının Activity arayüzü ile etkileşime geçebileceği zaman tetiklenir. Bu methoddan sonra, kullanıcı uygulama içerisinde herhangi bir etkileşimde bulunabilir.
-+ **onPause():** Activity ön taraftan, ara verme konumuna geçtiği zaman tetiklenir. Bu durum uygulamanın Home butonuna basılarak görünmez hale gelmesi ile ya da başka bir Activity'nin ön tarafta çalışma konumuna geçmesi ile gerçekleşir. Bu method içerisinde, verilerin kaydedilmesi ve ön yüzdeki bazı materyallerin (dialog, animation gibi) durdurulması gerçekleştirilir.
++ **onPause():** Activity ön taraftan, ara verme konumuna geçtiği zaman tetiklenir. Bu durum uygulamanın Home butonuna basılarak görünmez hale gelmesi ile ya da başka bir Activity'nin ön tarafta çalışma konumuna geçmesi ile gerçekleşir. Bu method içerisinde, verilerin kaydedilmesi ve ön yüzdeki bazı materyallerin (dialog, animation gibi) durdurulması gerçekleştirilir.  
+
+
+
+### Referanslar
++ [Android Developers: Activity](http://developer.android.com/reference/android/app/Activity.html)
