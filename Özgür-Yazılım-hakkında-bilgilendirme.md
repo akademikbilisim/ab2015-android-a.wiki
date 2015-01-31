@@ -1,6 +1,6 @@
 Bu özgür yazılım tanımını, belirli bir yazılımın, özgür yazılım olarak sayılmasının koşullarını açıkça göstermek için yapıyoruz. Arada sırada açıklık getirmek amacıyla bu tanımı yeniden gözden geçiririz. Eğer yaptığımız değişikliklere gözatmak isterseniz, lütfen daha fazla bilgi için aşağıdaki Kayıtlar kısmına bakınız.
 
-"Özgür yazılım" bir özgürlük meselesidir, fiyat değil1.
+"Özgür yazılım" bir özgürlük meselesidir, fiyat değil.
 
 Özgür yazılım kavramı, kullanıcıların, yazılımı çalıştırma, kopyalama, dağıtma, üzerinde çalışma, değiştirme ve geliştirme özgürlükleriyle ilgili bir kavramdır. Daha açık konuşacak olursak, "özgür yazılım" kavramı, yazılım kullanıcıları dört olmazsa olmaz özgürlüğe sahiplerdir demektir:
 
