@@ -8,7 +8,7 @@ Android Açık Kaynak Projesi (AOSP) üzerinden açık kaynak bir proje olarak s
 ### Nasıl Çalışır?  
 Android İşletim Sistemi, desteklenen cihaz donanımı üzerine kurulmuş Linux kerneli ile yazılımcılara sunulan Android SDK arasındaki tüm kütüphaneleri sağlar ve akışlarını kontrol eder. Android'de, Java kodunu çalıştıran JVM ile birlikte, Android platformunun işlemci ve hafıza kullanımına optimize olarak dizayn edilen Dalvik kullanılmaktadır. Ancak Dalvik Android 5.0 ile birlikte yerini komple olarak ART'a bırakmıştır.  
 
-[Android Sistem Mimarisi](http://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Android-System-Architecture.svg/906px-Android-System-Architecture.svg.png)
+![Android Sistem Mimarisi](http://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Android-System-Architecture.svg/906px-Android-System-Architecture.svg.png)
   
 ### Referanslar
 + *[Apache Yazılım Lisansı 2.0](http://ozgurlisanslar.org.tr/apache/)*  
