@@ -1,1 +1,13 @@
-Android-A Kurs Özeti
+1.Gün özeti aşağıdaki şekildedir;
+### Geliştirme Öncesi
++ Android nedir, nasıl çalışır?
++ Android üzerine geliştirme yapmak için gerekli materyallerin tanıtımı
++ Android Studio üzerindeki gerekli parçaların kullanımı
+### Basit Uygulama Mekanikleri
++ Bir Android uygulamasının ağaç yapısı
++ Android manifest dosyası
++ Activity sınıfının çalışma mantığı ve uygulanması
++ Log sınıfının türleri ve uygulanması
++ View ve Layout sınıflarının tanıtımı ve uygulanması
++ Button, EditText ve Listener sınıflarının tanıtımı ve uygulanması
++ Intent sınıfının tanıtımı ve Activity'ler arasındaki veri alışverişi ile uygulanması
