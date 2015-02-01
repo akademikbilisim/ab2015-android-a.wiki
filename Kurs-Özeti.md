@@ -12,6 +12,7 @@
 + Log sınıfının türleri ve uygulanması
 + View ve Layout sınıflarının tanıtımı ve uygulanması  
 + Button, EditText ve Listener sınıflarının tanıtımı ve uygulanması  
+  
 ## 2.Gün  
 + ActionBar ve Menü oluşturma  
 + Intent sınıfının tanıtımı ve Activity'ler arasındaki veri alışverişi ile uygulanması  
@@ -19,9 +20,11 @@
 + ListView ve Adapter öğeleri ve uygulanması  
 + Custom ListView oluşturulması  
 + AsyncTask ile web servisi çağrısı  
+  
 ## 3.Gün  
 + SQLite veritabanı işlemleri  
 + Git'e Giriş  
 + Workshop başlangıcı  
+  
 ## 4.Gün  
 + Workshop devamı
