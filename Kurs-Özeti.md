@@ -12,6 +12,7 @@
 + Log sınıfının türleri ve uygulanması
 + View ve Layout sınıflarının tanıtımı ve uygulanması  
 + Button, EditText ve Listener sınıflarının tanıtımı ve uygulanması  
+  
 *İlk gün içerisinde geliştirilen uygulamaya [ab2015-android-a/ab2015-1](https://github.com/akademikbilisim/ab2015-android-a/tree/master/ab2014-1) deposundan erişebilirsiniz.*  
   
 ## 2.Gün  
