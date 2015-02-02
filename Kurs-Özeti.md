@@ -30,3 +30,4 @@
 ## 4.Gün  
 + Workshop devamı  
 + Git'e Giriş  
++ Play Store yönetimi
