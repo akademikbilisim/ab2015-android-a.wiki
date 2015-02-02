@@ -20,13 +20,13 @@
 + Intent sınıfının tanıtımı ve Activity'ler arasındaki veri alışverişi ile uygulanması  
 + JSON veri tipinin ayrıştırılması  
 + ListView ve Adapter öğeleri ve uygulanması  
-+ Custom ListView oluşturulması  
-+ AsyncTask ile web servisi çağrısı  
   
 ## 3.Gün  
 + SQLite veritabanı işlemleri  
-+ Git'e Giriş  
++ Custom ListView oluşturulması  
++ AsyncTask ile web servisi çağrısı  
 + Workshop başlangıcı  
   
 ## 4.Gün  
-+ Workshop devamı
++ Workshop devamı  
++ Git'e Giriş  
